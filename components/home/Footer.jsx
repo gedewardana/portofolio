@@ -6,7 +6,7 @@ export default async function Footer() {
 
   return (
     <footer className="border-t border-slate-800/80 py-8 text-center text-slate-500 text-sm">
-      <p>© {new Date().getFullYear()} Portfolio. Built with Next.js & Tailwind CSS.</p>
+      <p>© {new Date().getFullYear()} Gede Wardana. Built with Next.js &amp; Tailwind CSS.</p>
     </footer>
   );
 }

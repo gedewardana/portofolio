@@ -13,15 +13,16 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "web portofolio",
-  description: "portofolio",
+  title: "Gede Wardana | Web Developer & IT Support",
+  description:
+    "Portofolio Gede Wardana: Web Development (Next.js & MySQL), Microsoft Office & Google Workspace, serta Instalasi Windows & Office 365.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="id"
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased scroll-smooth`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>

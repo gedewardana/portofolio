@@ -5,6 +5,7 @@ import { Menu, X } from "lucide-react";
 const navLinks = [
   { name: "Tentang", href: "#about" },
   { name: "Keahlian", href: "#skills" },
+  { name: "Layanan", href: "#services" },
   { name: "Proyek", href: "#projects" },
   { name: "Kontak", href: "#contact" },
 ];
@@ -17,7 +18,7 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <a href="#" className="text-xl font-bold tracking-wider text-teal-400">
-            PORTFOLIO<span className="text-slate-100">.</span>
+            I GEDE WARDANA KUSUMA<span className="text-slate-100">.</span>
           </a>
 
           {/* Desktop Nav */}
